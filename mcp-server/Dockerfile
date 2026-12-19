@@ -6,7 +6,7 @@ COPY wintermute/main.py main.py
 COPY wintermute/uv.lock uv.lock
 ENV UV_PYTHON_INSTALL_DIR=/home/wintermute/.uv-python
 RUN apk add --no-cache python3=3.14.11-r0 uv=0.11.19-r2 &&\
-    apk add --no-cache --virtual .build-time-dependencies curl=8.22.0-r0 &&\
+    apk add --no-cache --virtual .build-time-dependencies curl=8.23.0-r0 &&\
     apk upgrade --no-cache libcrypto3 libssl3 &&\
     curl --fail --location --retry 3 \
         https://github.com/cyberphor/skills/releases/latest/download/skills.tar.gz \
